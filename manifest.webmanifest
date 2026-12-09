@@ -1,14 +1,14 @@
 {
   "name": "Orbit Log 航行ログ",
   "short_name": "Orbit Log",
-  "description": "メモとToDoを流して、星図に並べる宇宙デザインのログ帳",
+  "description": "ひとことから残せる、メモとToDoのログ帳。優先度とタグで整理できます。",
   "lang": "ja",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#081525",
-  "theme_color": "#081525",
+  "background_color": "#121720",
+  "theme_color": "#121720",
   "icons": [
     { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
     { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
